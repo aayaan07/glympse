@@ -1,0 +1,30 @@
+# Build outputs & caches
+*.iml
+.gradle/
+.kotlin/
+/build/
+app/build/
+app/release/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local IDE & environment files
+.idea/
+local.properties
+/local.properties
+.env
+.env.*
+
+# Keystores, signing secrets & binary packages
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+
+# OS, logs & internal docs
+.DS_Store
+Thumbs.db
+*.log
+PROJECT.md

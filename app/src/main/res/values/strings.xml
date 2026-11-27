@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Glympse</string>
+    <string name="trust_badge_offline">100% On-Device • Private</string>
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_transactions">Ledger</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="fab_add_cash">Add Cash Expense</string>
+    <string name="search_transactions_hint">Search merchant, VPA, UTR, amount, or SMS…</string>
+    <string name="onboarding_title">Private On-Device SMS Expense Tracker</string>
+    <string name="onboarding_subtitle">Automatically parses bank and UPI transaction alerts on-device with zero internet access.</string>
+    <string name="scan_inbox_action">Scan SMS Inbox</string>
+    <string name="export_json_action">Export JSON Backup</string>
+    <string name="export_csv_action">Export CSV Ledger</string>
+    <string name="import_json_action">Restore JSON Backup</string>
+</resources>

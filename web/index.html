@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glympse — Offline Expense Tracker for Android</title>
+  <meta name="description" content="Glympse automatically turns your Indian bank and UPI text alerts into a clean, private spending tracker right on your phone.">
+  <link rel="icon" type="image/png" href="assets/ic_glympse_logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Floating Navbar (with gap from top edge) -->
+  <div class="nav-float-wrap">
+    <header class="nav-pill">
+      <a class="brand" href="#top">
+        <img src="assets/ic_glympse_logo.png" alt="Glympse logo" width="28" height="28">
+        <span>Glympse</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#screens">Screenshots</a>
+        <a href="#features">Features</a>
+        <a href="#open-source">Open Source</a>
+      </nav>
+      <a class="nav-btn" href="Glympse_v1.0.0.apk" download="Glympse_v1.0.0.apk">Download APK</a>
+    </header>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Main Tagline -> 2 Buttons -> 3 Screenshots -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <h1>Track your UPI &amp; bank spending, completely offline.</h1>
+          <p class="hero-lead">
+            Glympse reads your bank and UPI text alerts right on your phone and turns them into a clean personal expense tracker—with zero cloud accounts.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn-blue" href="Glympse_v1.0.0.apk" download="Glympse_v1.0.0.apk">Download APK</a>
+          <a class="btn-ghost" href="https://github.com/aayaan07/glympse" target="_blank" rel="noopener">See Source Code</a>
+        </div>
+
+        <div class="screens-grid" id="screens">
+          <div class="screen-item">
+            <img src="assets/ss-1.png" alt="Glympse Home Overview screen showing monthly spend and daily budget">
+          </div>
+          <div class="screen-item">
+            <img src="assets/ss-2.png" alt="Glympse Transaction History screen showing recent payments and filters">
+          </div>
+          <div class="screen-item">
+            <img src="assets/ss-3.png" alt="Glympse Spending Breakdown screen showing category bubbles">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Bento Grid (Features, Safety, Open Source & Honest Bug Note) -->
+    <section class="section section-white" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Simple, safe, and open source.</h2>
+          <p>
+            Built to organize messy bank texts without asking for your passwords or sending data off your phone.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Features -->
+          <article class="bento-card span-7">
+            <div>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <h3>Smart SMS sorting &amp; daily budgets</h3>
+              <p>
+                Automatically keeps real bank and UPI payments while skipping one-time passwords, promo messages, failed payments, and duplicate alerts. Set monthly budgets to see how much is safe to spend each day.
+              </p>
+            </div>
+            <div class="mini-panel">
+              <div class="mini-row"><span>Bank &amp; UPI alerts</span><span class="badge-green">Saved</span></div>
+              <div class="mini-row"><span>OTPs &amp; promo texts</span><span class="badge-rose">Ignored</span></div>
+              <div class="mini-row"><span>Daily budget pacing</span><span class="badge-blue">On Track</span></div>
+            </div>
+          </article>
+
+          <!-- Card 2: Safety -->
+          <article class="bento-card span-5">
+            <div>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>100% offline &amp; private</h3>
+              <p>
+                Glympse never connects to the internet—there are no logins, no servers, and no tracking. Your financial history stays strictly on your phone, and you can export or restore backups anytime.
+              </p>
+            </div>
+            <div class="mini-panel">
+              <div class="mini-row"><span>Internet access</span><span class="badge-green">Never used</span></div>
+              <div class="mini-row"><span>Cloud sign-in</span><span class="badge-green">None required</span></div>
+            </div>
+          </article>
+
+          <!-- Card 3: Accounts & Self-Transfers -->
+          <article class="bento-card span-6">
+            <div>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+              </div>
+              <h3>All accounts &amp; self-transfers</h3>
+              <p>
+                Detects your bank accounts, cards, and cash entries automatically. Moving money between your own accounts is linked as a self-transfer so it never inflates your spending totals.
+              </p>
+            </div>
+            <div class="mini-panel chip-grid">
+              <span class="channel-chip">UPI</span>
+              <span class="channel-chip">Card</span>
+              <span class="channel-chip">Bank</span>
+              <span class="channel-chip">ATM</span>
+              <span class="channel-chip">Cash</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Open Source & Bug Report Note -->
+          <article class="bento-card span-6" id="open-source">
+            <div>
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <h3>Open source &amp; honest</h3>
+              <p>
+                Glympse is completely open source so anyone can inspect the code or build it themselves. It’s still growing and isn’t perfect—it may have some bugs across different bank message formats. Kindly report any issue on GitHub if you find one.
+              </p>
+            </div>
+            <div class="card-links">
+              <a class="inline-btn" href="https://github.com/aayaan07/glympse/issues" target="_blank" rel="noopener">Report an issue on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean Footer -->
+  <footer class="footer-wrap">
+    <div class="container footer">
+      <div class="footer-brand">
+        <img src="assets/ic_glympse_logo.png" alt="Glympse logo" width="26" height="26">
+        <span>Glympse</span>
+      </div>
+      <p class="footer-credit">
+        Built by @<a href="https://aayaan.is-a.dev" target="_blank" rel="noopener">Aayaan</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
